@@ -1,0 +1,46 @@
+{
+ "menu": {
+  "len": 96.0,
+  "loop": true
+ },
+ "victory": {
+  "len": 12.784014,
+  "loop": false
+ },
+ "ground_explore": {
+  "len": 68.571429,
+  "loop": true
+ },
+ "ground_tension": {
+  "len": 68.571429,
+  "loop": true
+ },
+ "ground_combat": {
+  "len": 68.571429,
+  "loop": true
+ },
+ "space_calm": {
+  "len": 80.0,
+  "loop": true
+ },
+ "space_battle": {
+  "len": 80.0,
+  "loop": true
+ },
+ "boss_1": {
+  "len": 60.952381,
+  "loop": true
+ },
+ "boss_2": {
+  "len": 60.952381,
+  "loop": true
+ },
+ "boss_3": {
+  "len": 60.952381,
+  "loop": true
+ },
+ "loss": {
+  "len": 35.382744,
+  "loop": false
+ }
+}
